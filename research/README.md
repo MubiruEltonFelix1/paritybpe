@@ -35,3 +35,7 @@ Akera, B., Mukiibi, J., Naggayi, L. S., Babirye, C., Owomugisha, I., Nsumba, S.,
 - The tiny 1K-vocabulary model experiment does not establish a quality benefit from adaptive weighting: pooled BPE had the lowest aggregate held-out next-token BPB, as reported in the dashboard. This negative result motivates multiple seeds, larger models, more vocabulary sizes, and downstream task evaluation before any stronger conclusion.
 
 Next research milestone: characterize the tradeoff across vocabulary sizes and training language proportions with multiple seeds, then evaluate a downstream supervised task using a separate benchmark. Do not treat the pilot as a finished thesis or publish an improvement claim without these controls.
+
+## Follow-up study
+
+[Experiment 002](exp2/README.md) adds five new seed draws and four vocabulary budgets, a matched fair-max baseline based on [Foroutan et al., ACL 2026](https://aclanthology.org/2026.acl-long.342/), exact-deduplicated external Makerere MPTC evaluation, and paired tiny-model experiments. Tokenization parity is established prior work; the distinguishing research question is the relationship among parity, absolute savings for the target languages, and modeling quality in this Ugandan-language setting.

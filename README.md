@@ -6,7 +6,21 @@ ParityBPE is an experimental, reproducible research project that studies this qu
 
 > **Status:** v0.1 research pilot, not a production tokenizer or a completed thesis.
 
-## Pilot results
+## Experiment 002: five seeds, two corpora, four vocabulary sizes
+
+[Full report and research protocol](research/exp2/results/REPORT.md) · [Reproduction instructions](research/exp2/README.md)
+
+At the 4,096-token vocabulary budget on 1,000 exact-deduplicated external MPTC aligned rows, the adaptive tokenizer reduced the worst English-relative parity gap by **27.34%** on average across five paired seeds (95% seed interval 26.08–28.59%). But total non-English token count increased by **422.6** on average (95% seed interval 314.8–530.4). Published fair-max gave a larger parity improvement, with a larger absolute cost.
+
+![Experiment 002: parity versus absolute token cost](research/exp2/results/parity-vs-cost.svg)
+
+The 20 matched tiny-model runs at 1K vocabulary also found no clear aggregate BPB difference: adaptive minus pooled was −0.0092 on MPTC (95% paired-seed interval −0.0330 to +0.0147). All three alternatives’ intervals included zero. This does not establish equivalence or downstream accuracy.
+
+![Experiment 002: language-model BPB differences](research/exp2/results/lm-differences.svg)
+
+**Takeaway:** measuring parity alone is insufficient. Report per-language absolute counts as well. This is a reproducible trade-off study, not a claim that all languages become cheaper or that parity-aware BPE is itself novel.
+
+## Experiment 001 pilot results
 
 On the 500 held-out aligned test sentences, existing reference encodings allocate substantially different token counts to the same content.
 
@@ -68,8 +82,8 @@ The pipeline downloads the pinned public SALT archive independently. It does not
 
 Uses the [SALT v1.1 public archive](https://github.com/SunbirdAI/salt-data-archive) (CC BY-SA 4.0; Akera et al., AfricaNLP 2022), pinned to revision `a58f054ee111500bb52bd7b033ecb07d1a79f12c`. Derived data artifacts retain attribution and license terms. See `dist/research/ATTRIBUTION.txt` and `research/README.md`.
 
-Related: [The Token Tax: Systematic Bias in Multilingual Tokenization](https://aclanthology.org/2026.africanlp-main.10/), and [Tokenizer Choice for LLM Training: Negligible or Crucial?](https://arxiv.org/abs/2310.08754).
+Direct comparator: [Parity-Aware Byte-Pair Encoding (Foroutan et al., ACL 2026)](https://aclanthology.org/2026.acl-long.342/), benchmarked in Experiment 002. Related: [The Token Tax: Systematic Bias in Multilingual Tokenization](https://aclanthology.org/2026.africanlp-main.10/), and [Tokenizer Choice for LLM Training: Negligible or Crucial?](https://arxiv.org/abs/2310.08754).
 
 ## Next steps
 
-Multiple independent seeds, larger vocabulary sweeps, out-of-domain evaluation and downstream task accuracy are needed before drawing strong conclusions about fairness or model quality.
+Experiment 002 adds multiple seeds, four vocabulary budgets and an external corpus. Next: optimize absolute target-language token reductions under an explicit parity/English-efficiency constraint, then evaluate downstream supervised tasks and larger models before broad claims.

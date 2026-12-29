@@ -1,0 +1,3582 @@
+[
+  {
+    "method": "pooled",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 11,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 11.853,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 169707,
+    "training_examples_truncated": 27,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.89742
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.89286
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 4.9522
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.84841
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.75722
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.57254
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.40543
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.3748
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.55576
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.36433
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.33899
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.39601,
+        "nll_nats": 62595.83032,
+        "tokens": 14625,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 34096.68,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.05074,
+        "nll_nats": 60002.02124,
+        "tokens": 13420,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 84820.63,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.03653,
+        "nll_nats": 61048.54907,
+        "tokens": 13426,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 88073.03,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.0226,
+        "nll_nats": 51929.34888,
+        "tokens": 13424,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 100876.95,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.40784,
+        "nll_nats": 64516.9314,
+        "tokens": 15022,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 86438.48,
+        "eval_windows": 501
+      },
+      "lug": {
+        "bpb": 3.09371,
+        "nll_nats": 61925.84912,
+        "tokens": 13790,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 91805.9,
+        "eval_windows": 502
+      },
+      "nyn": {
+        "bpb": 3.05566,
+        "nll_nats": 63729.17651,
+        "tokens": 13988,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 114989.31,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.04762,
+        "nll_nats": 55701.08179,
+        "tokens": 14338,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 94062.33,
+        "eval_windows": 503
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.29057,
+        "nll_nats": 108226.14343,
+        "tokens": 25827,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 77742.31,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.14084,
+        "nll_nats": 107901.81921,
+        "tokens": 23704,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 76403.32,
+        "eval_windows": 1001
+      },
+      "nyn": {
+        "bpb": 3.01403,
+        "nll_nats": 104468.80273,
+        "tokens": 23085,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 81110.42,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.12213,
+        "nll_nats": 94949.57739,
+        "tokens": 24119,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 72639.17,
+        "eval_windows": 1001
+      }
+    },
+    "checkpoint": "pooled-lm-weights.npz"
+  },
+  {
+    "method": "balanced",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 11,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 11.826,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 169739,
+    "training_examples_truncated": 24,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.91051
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.89127
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 4.96347
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.86758
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.79662
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.58999
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.40651
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.36263
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.50396
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.34412
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.31788
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.36437,
+        "nll_nats": 62012.72681,
+        "tokens": 14574,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 34055.06,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.05,
+        "nll_nats": 59987.46875,
+        "tokens": 13472,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 67611.14,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.03621,
+        "nll_nats": 61042.10986,
+        "tokens": 13509,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 78444.27,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.01061,
+        "nll_nats": 51723.30762,
+        "tokens": 13376,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 81932.39,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.37439,
+        "nll_nats": 63883.77026,
+        "tokens": 14961,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 100749.86,
+        "eval_windows": 501
+      },
+      "lug": {
+        "bpb": 3.08831,
+        "nll_nats": 61817.77734,
+        "tokens": 13828,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 85586.04,
+        "eval_windows": 502
+      },
+      "nyn": {
+        "bpb": 3.05601,
+        "nll_nats": 63736.47339,
+        "tokens": 14077,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 101092.7,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.02976,
+        "nll_nats": 55374.61865,
+        "tokens": 14265,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 98753.98,
+        "eval_windows": 503
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.26704,
+        "nll_nats": 107452.49023,
+        "tokens": 25750,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 68320.13,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.14117,
+        "nll_nats": 107913.2981,
+        "tokens": 23765,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 79861.6,
+        "eval_windows": 1001
+      },
+      "nyn": {
+        "bpb": 3.01295,
+        "nll_nats": 104431.22144,
+        "tokens": 23252,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 89178.45,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.11548,
+        "nll_nats": 94747.44702,
+        "tokens": 23979,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 68904.93,
+        "eval_windows": 1001
+      }
+    },
+    "checkpoint": "balanced-lm-weights.npz"
+  },
+  {
+    "method": "fairmax",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 11,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 12.107,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 171784,
+    "training_examples_truncated": 28,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.90413
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.85435
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 4.94279
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.75965
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.72011
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.51643
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.38303
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.28484
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.49685
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.28573
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.27539
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.20512,
+        "nll_nats": 59077.36572,
+        "tokens": 14001,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 32759.2,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.06946,
+        "nll_nats": 60370.21558,
+        "tokens": 13907,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 100025.59,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.04379,
+        "nll_nats": 61194.55762,
+        "tokens": 13905,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 90972.0,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 2.99957,
+        "nll_nats": 51533.67188,
+        "tokens": 13609,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 96644.09,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.2155,
+        "nll_nats": 60875.58911,
+        "tokens": 14402,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 88324.76,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.11594,
+        "nll_nats": 62370.76123,
+        "tokens": 14329,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 117742.19,
+        "eval_windows": 502
+      },
+      "nyn": {
+        "bpb": 3.06671,
+        "nll_nats": 63959.54688,
+        "tokens": 14525,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 106129.2,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.00929,
+        "nll_nats": 55000.51965,
+        "tokens": 14516,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 73859.34,
+        "eval_windows": 506
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.1039,
+        "nll_nats": 102086.60327,
+        "tokens": 24825,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 75966.02,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.16833,
+        "nll_nats": 108846.35608,
+        "tokens": 24724,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 83940.08,
+        "eval_windows": 1001
+      },
+      "nyn": {
+        "bpb": 3.05077,
+        "nll_nats": 105742.16858,
+        "tokens": 24164,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 76890.3,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.08235,
+        "nll_nats": 93739.97913,
+        "tokens": 24488,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 74674.79,
+        "eval_windows": 1001
+      }
+    },
+    "checkpoint": "fairmax-lm-weights.npz"
+  },
+  {
+    "method": "adaptive",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 11,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 10.295,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 169980,
+    "training_examples_truncated": 27,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.89563
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.88438
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 4.97054
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.82624
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.76187
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.55877
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.41683
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.33672
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.49053
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.3064
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.23822
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.3073,
+        "nll_nats": 60960.63208,
+        "tokens": 14418,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 33095.45,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.03725,
+        "nll_nats": 59736.77026,
+        "tokens": 13549,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 70140.25,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.02488,
+        "nll_nats": 60814.44116,
+        "tokens": 13639,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 84599.15,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.00011,
+        "nll_nats": 51542.92676,
+        "tokens": 13397,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 73299.46,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.3173,
+        "nll_nats": 62802.81348,
+        "tokens": 14830,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 118692.84,
+        "eval_windows": 501
+      },
+      "lug": {
+        "bpb": 3.07236,
+        "nll_nats": 61498.43604,
+        "tokens": 13900,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 115159.12,
+        "eval_windows": 502
+      },
+      "nyn": {
+        "bpb": 3.04985,
+        "nll_nats": 63607.94604,
+        "tokens": 14236,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 106109.78,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.02417,
+        "nll_nats": 55272.37622,
+        "tokens": 14304,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 102891.62,
+        "eval_windows": 503
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.20007,
+        "nll_nats": 105249.69238,
+        "tokens": 25471,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 95709.9,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.1231,
+        "nll_nats": 107292.50256,
+        "tokens": 23895,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 89204.54,
+        "eval_windows": 1001
+      },
+      "nyn": {
+        "bpb": 3.00589,
+        "nll_nats": 104186.76208,
+        "tokens": 23480,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 76176.61,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.10279,
+        "nll_nats": 94361.59741,
+        "tokens": 24020,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 69766.83,
+        "eval_windows": 1001
+      }
+    },
+    "checkpoint": "parity-lm-weights.npz"
+  },
+  {
+    "method": "pooled",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 23,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 10.483,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 170064,
+    "training_examples_truncated": 27,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.95516
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.95535
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 5.06504
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.73492
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.8996
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.6166
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.44238
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.35469
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.40085
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.32276
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.19835
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.3705,
+        "nll_nats": 62125.55664,
+        "tokens": 14592,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 29452.57,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.03074,
+        "nll_nats": 59608.76489,
+        "tokens": 13418,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 51667.81,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.06917,
+        "nll_nats": 61704.89746,
+        "tokens": 13481,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 99812.22,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.02576,
+        "nll_nats": 51983.53564,
+        "tokens": 13425,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 112861.59,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.38202,
+        "nll_nats": 64028.13623,
+        "tokens": 15011,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 123298.06,
+        "eval_windows": 501
+      },
+      "lug": {
+        "bpb": 3.06336,
+        "nll_nats": 61318.28491,
+        "tokens": 13791,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 96552.24,
+        "eval_windows": 503
+      },
+      "nyn": {
+        "bpb": 3.09072,
+        "nll_nats": 64460.40527,
+        "tokens": 14035,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 113091.64,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.04976,
+        "nll_nats": 55740.20264,
+        "tokens": 14343,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 131315.18,
+        "eval_windows": 503
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.27793,
+        "nll_nats": 107810.52234,
+        "tokens": 25777,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 89756.27,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.12522,
+        "nll_nats": 107365.38098,
+        "tokens": 23755,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 76465.65,
+        "eval_windows": 1000
+      },
+      "nyn": {
+        "bpb": 3.0462,
+        "nll_nats": 105583.72314,
+        "tokens": 23150,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 71839.87,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.11126,
+        "nll_nats": 94619.16101,
+        "tokens": 24022,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 83428.13,
+        "eval_windows": 1000
+      }
+    },
+    "checkpoint": "pooled-lm-weights.npz"
+  },
+  {
+    "method": "balanced",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 23,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 10.361,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 170129,
+    "training_examples_truncated": 28,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.95841
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.94906
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 5.05581
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.73203
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.89229
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.62868
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.44895
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.35279
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.39937
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.33133
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.19817
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.39165,
+        "nll_nats": 62515.54834,
+        "tokens": 14546,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 30912.33,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.04319,
+        "nll_nats": 59853.70142,
+        "tokens": 13509,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 85689.03,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.07951,
+        "nll_nats": 61912.79272,
+        "tokens": 13620,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 84549.18,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.00726,
+        "nll_nats": 51665.79199,
+        "tokens": 13349,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 102585.27,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.40714,
+        "nll_nats": 64503.69507,
+        "tokens": 14960,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 127585.27,
+        "eval_windows": 501
+      },
+      "lug": {
+        "bpb": 3.07853,
+        "nll_nats": 61621.9668,
+        "tokens": 13862,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 106158.48,
+        "eval_windows": 502
+      },
+      "nyn": {
+        "bpb": 3.10679,
+        "nll_nats": 64795.5498,
+        "tokens": 14177,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 104865.64,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.02233,
+        "nll_nats": 55238.78735,
+        "tokens": 14216,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 104951.52,
+        "eval_windows": 502
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.29348,
+        "nll_nats": 108321.93457,
+        "tokens": 25676,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 84056.54,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.1286,
+        "nll_nats": 107481.48291,
+        "tokens": 23850,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 74342.31,
+        "eval_windows": 1001
+      },
+      "nyn": {
+        "bpb": 3.0621,
+        "nll_nats": 106134.93176,
+        "tokens": 23359,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 82430.65,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.08417,
+        "nll_nats": 93795.30798,
+        "tokens": 23873,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 79721.64,
+        "eval_windows": 1000
+      }
+    },
+    "checkpoint": "balanced-lm-weights.npz"
+  },
+  {
+    "method": "fairmax",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 23,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 12.698,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 171906,
+    "training_examples_truncated": 29,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.96104
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.86988
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 5.07283
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.64118
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.73992
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.59596
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.37579
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.28996
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.34106
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.24505
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.15889
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.22321,
+        "nll_nats": 59410.84082,
+        "tokens": 13980,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 20192.88,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.07208,
+        "nll_nats": 60421.85449,
+        "tokens": 13896,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 75014.63,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.09624,
+        "nll_nats": 62249.1814,
+        "tokens": 13948,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 96732.37,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.03461,
+        "nll_nats": 52135.64331,
+        "tokens": 13599,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 115095.7,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.22782,
+        "nll_nats": 61108.94214,
+        "tokens": 14376,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 70129.56,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.11372,
+        "nll_nats": 62326.50684,
+        "tokens": 14318,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 84446.7,
+        "eval_windows": 502
+      },
+      "nyn": {
+        "bpb": 3.11489,
+        "nll_nats": 64964.55054,
+        "tokens": 14565,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 76857.34,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.04986,
+        "nll_nats": 55741.93079,
+        "tokens": 14525,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 80613.14,
+        "eval_windows": 506
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.13149,
+        "nll_nats": 102994.29126,
+        "tokens": 24757,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 78018.56,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.17129,
+        "nll_nats": 108947.81445,
+        "tokens": 24658,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 85549.31,
+        "eval_windows": 1001
+      },
+      "nyn": {
+        "bpb": 3.08948,
+        "nll_nats": 107083.86365,
+        "tokens": 24147,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 75882.15,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.10881,
+        "nll_nats": 94544.65906,
+        "tokens": 24424,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 74817.87,
+        "eval_windows": 1000
+      }
+    },
+    "checkpoint": "fairmax-lm-weights.npz"
+  },
+  {
+    "method": "adaptive",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 23,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 12.956,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 170283,
+    "training_examples_truncated": 25,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.95304
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.9558
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 5.07225
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.75617
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.87113
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.62096
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.45804
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.35432
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.37413
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.3298
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.18818
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.32526,
+        "nll_nats": 61291.72803,
+        "tokens": 14376,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 31372.73,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.04047,
+        "nll_nats": 59800.12476,
+        "tokens": 13593,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 84415.78,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.06633,
+        "nll_nats": 61647.67871,
+        "tokens": 13650,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 80659.79,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.01902,
+        "nll_nats": 51867.79028,
+        "tokens": 13378,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 79680.17,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.33748,
+        "nll_nats": 63184.99072,
+        "tokens": 14780,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 74988.77,
+        "eval_windows": 501
+      },
+      "lug": {
+        "bpb": 3.07511,
+        "nll_nats": 61553.49829,
+        "tokens": 13953,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 84403.68,
+        "eval_windows": 502
+      },
+      "nyn": {
+        "bpb": 3.09343,
+        "nll_nats": 64516.95703,
+        "tokens": 14242,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 90402.07,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.03913,
+        "nll_nats": 55545.91919,
+        "tokens": 14285,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 90902.69,
+        "eval_windows": 504
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.223,
+        "nll_nats": 106003.85339,
+        "tokens": 25379,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 74766.43,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.12494,
+        "nll_nats": 107355.64636,
+        "tokens": 23995,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 71064.77,
+        "eval_windows": 1001
+      },
+      "nyn": {
+        "bpb": 3.05115,
+        "nll_nats": 105755.53906,
+        "tokens": 23473,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 81972.89,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.11002,
+        "nll_nats": 94581.5199,
+        "tokens": 24006,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 86868.3,
+        "eval_windows": 1000
+      }
+    },
+    "checkpoint": "parity-lm-weights.npz"
+  },
+  {
+    "method": "pooled",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 37,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 13.336,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 167163,
+    "training_examples_truncated": 18,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.94713
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.81556
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 5.02577
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.86351
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.74171
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.60217
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.56195
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.31973
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.3417
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.33152
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.25565
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.34209,
+        "nll_nats": 61601.96704,
+        "tokens": 14614,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 28338.07,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.01851,
+        "nll_nats": 59368.19775,
+        "tokens": 13410,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 60384.1,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.05501,
+        "nll_nats": 61420.19946,
+        "tokens": 13454,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 67958.3,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.02836,
+        "nll_nats": 52028.19702,
+        "tokens": 13460,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 57469.93,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.34222,
+        "nll_nats": 63274.71973,
+        "tokens": 15007,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 70454.99,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.05133,
+        "nll_nats": 61077.61523,
+        "tokens": 13761,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 89792.39,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.0777,
+        "nll_nats": 64188.91553,
+        "tokens": 14014,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 89825.14,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.05194,
+        "nll_nats": 55779.95117,
+        "tokens": 14371,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 92452.07,
+        "eval_windows": 503
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.22806,
+        "nll_nats": 106170.21167,
+        "tokens": 25820,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 80185.65,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.09852,
+        "nll_nats": 106447.95618,
+        "tokens": 23678,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 77547.98,
+        "eval_windows": 1001
+      },
+      "nyn": {
+        "bpb": 3.02923,
+        "nll_nats": 104995.61121,
+        "tokens": 23122,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 85276.11,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.1071,
+        "nll_nats": 94492.72473,
+        "tokens": 24145,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 90628.91,
+        "eval_windows": 1001
+      }
+    },
+    "checkpoint": "pooled-lm-weights.npz"
+  },
+  {
+    "method": "balanced",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 37,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 14.906,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 167172,
+    "training_examples_truncated": 19,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.93945
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.81666
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 5.01466
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.87146
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.72612
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.56607
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.5369
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.33802
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.3766
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.3373
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.25519
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.34071,
+        "nll_nats": 61576.61304,
+        "tokens": 14540,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 26780.77,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.04443,
+        "nll_nats": 59878.01831,
+        "tokens": 13484,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 76717.91,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.06133,
+        "nll_nats": 61547.22192,
+        "tokens": 13544,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 75647.26,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.00132,
+        "nll_nats": 51563.76318,
+        "tokens": 13375,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 102796.05,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.34124,
+        "nll_nats": 63256.20142,
+        "tokens": 14924,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 91883.94,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.06555,
+        "nll_nats": 61362.15283,
+        "tokens": 13812,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 80832.21,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.08379,
+        "nll_nats": 64315.9502,
+        "tokens": 14106,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 86305.38,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.01908,
+        "nll_nats": 55179.39746,
+        "tokens": 14280,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 70120.4,
+        "eval_windows": 503
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.22902,
+        "nll_nats": 106201.87488,
+        "tokens": 25720,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 67105.02,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.11734,
+        "nll_nats": 107094.60962,
+        "tokens": 23817,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 53359.71,
+        "eval_windows": 1001
+      },
+      "nyn": {
+        "bpb": 3.04111,
+        "nll_nats": 105407.30518,
+        "tokens": 23285,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 39803.6,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.08928,
+        "nll_nats": 93950.69336,
+        "tokens": 24021,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 39449.18,
+        "eval_windows": 1000
+      }
+    },
+    "checkpoint": "balanced-lm-weights.npz"
+  },
+  {
+    "method": "fairmax",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 37,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 15.146,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 169291,
+    "training_examples_truncated": 22,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.94249
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.76268
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 4.9699
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.78858
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.62056
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.54136
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.47638
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.32867
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.31289
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.24869
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.21717
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.24018,
+        "nll_nats": 59723.63403,
+        "tokens": 13992,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 25322.73,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.07893,
+        "nll_nats": 60556.62524,
+        "tokens": 13937,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 91698.44,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.07337,
+        "nll_nats": 61789.36816,
+        "tokens": 13934,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 91411.26,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.08122,
+        "nll_nats": 52936.44702,
+        "tokens": 13634,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 94921.43,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.24133,
+        "nll_nats": 61364.59131,
+        "tokens": 14380,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 85348.23,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.11983,
+        "nll_nats": 62448.61572,
+        "tokens": 14354,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 82925.61,
+        "eval_windows": 503
+      },
+      "nyn": {
+        "bpb": 3.09515,
+        "nll_nats": 64552.78833,
+        "tokens": 14504,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 74147.02,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.09658,
+        "nll_nats": 56595.95093,
+        "tokens": 14586,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 65361.89,
+        "eval_windows": 506
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.14081,
+        "nll_nats": 103300.65173,
+        "tokens": 24815,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 57658.01,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.16459,
+        "nll_nats": 108717.92358,
+        "tokens": 24743,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 42109.34,
+        "eval_windows": 1001
+      },
+      "nyn": {
+        "bpb": 3.0723,
+        "nll_nats": 106488.35059,
+        "tokens": 24148,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 47946.68,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.15883,
+        "nll_nats": 96065.80688,
+        "tokens": 24596,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 66435.35,
+        "eval_windows": 1001
+      }
+    },
+    "checkpoint": "fairmax-lm-weights.npz"
+  },
+  {
+    "method": "adaptive",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 37,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 14.922,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 167310,
+    "training_examples_truncated": 19,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.9436
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.81718
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 5.02433
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.86859
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.72148
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.5917
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.53402
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.30963
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.31195
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.31417
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.20744
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.26454,
+        "nll_nats": 60172.49976,
+        "tokens": 14374,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 34687.23,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.03601,
+        "nll_nats": 59712.39062,
+        "tokens": 13592,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 84675.6,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.06055,
+        "nll_nats": 61531.63281,
+        "tokens": 13656,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 90103.24,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.01518,
+        "nll_nats": 51801.78906,
+        "tokens": 13385,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 67049.59,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.25804,
+        "nll_nats": 61681.07471,
+        "tokens": 14729,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 58735.48,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.06601,
+        "nll_nats": 61371.43604,
+        "tokens": 13940,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 76264.19,
+        "eval_windows": 502
+      },
+      "nyn": {
+        "bpb": 3.0862,
+        "nll_nats": 64366.19873,
+        "tokens": 14241,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 49275.52,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.02838,
+        "nll_nats": 55349.48608,
+        "tokens": 14310,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 69136.11,
+        "eval_windows": 504
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.15307,
+        "nll_nats": 103704.08923,
+        "tokens": 25375,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 45604.0,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.11895,
+        "nll_nats": 107149.87073,
+        "tokens": 24012,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 49094.25,
+        "eval_windows": 1001
+      },
+      "nyn": {
+        "bpb": 3.03672,
+        "nll_nats": 105255.05652,
+        "tokens": 23474,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 67976.7,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.09434,
+        "nll_nats": 94104.46301,
+        "tokens": 24041,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 27288.73,
+        "eval_windows": 1000
+      }
+    },
+    "checkpoint": "parity-lm-weights.npz"
+  },
+  {
+    "method": "pooled",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 53,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 13.126,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 168617,
+    "training_examples_truncated": 33,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.99681
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.97563
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 5.11667
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.73972
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.58606
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.68468
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.53639
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.40845
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.47165
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.46357
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.3388
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.466,
+        "nll_nats": 63885.88379,
+        "tokens": 14595,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 23572.32,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.0527,
+        "nll_nats": 60040.72925,
+        "tokens": 13426,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 51998.92,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.05949,
+        "nll_nats": 61510.31299,
+        "tokens": 13447,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 73471.8,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.05794,
+        "nll_nats": 52536.42627,
+        "tokens": 13447,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 65432.3,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.46769,
+        "nll_nats": 65649.99219,
+        "tokens": 14979,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 68136.79,
+        "eval_windows": 501
+      },
+      "lug": {
+        "bpb": 3.08303,
+        "nll_nats": 61712.07153,
+        "tokens": 13766,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 82110.23,
+        "eval_windows": 500
+      },
+      "nyn": {
+        "bpb": 3.08422,
+        "nll_nats": 64324.72827,
+        "tokens": 14012,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 107931.8,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.07076,
+        "nll_nats": 56124.00732,
+        "tokens": 14334,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 102072.92,
+        "eval_windows": 503
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.36166,
+        "nll_nats": 110564.35889,
+        "tokens": 25799,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 70670.81,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.15522,
+        "nll_nats": 108396.02954,
+        "tokens": 23779,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 86217.63,
+        "eval_windows": 1000
+      },
+      "nyn": {
+        "bpb": 3.05088,
+        "nll_nats": 105745.93701,
+        "tokens": 23149,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 84728.22,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.15177,
+        "nll_nats": 95851.05945,
+        "tokens": 24084,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 78356.43,
+        "eval_windows": 1000
+      }
+    },
+    "checkpoint": "pooled-lm-weights.npz"
+  },
+  {
+    "method": "balanced",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 53,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 13.014,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 168637,
+    "training_examples_truncated": 34,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.99673
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.96375
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 5.10054
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.76317
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.60259
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.69366
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.54727
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.40308
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.45095
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.44022
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.30422
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.43923,
+        "nll_nats": 63392.53882,
+        "tokens": 14568,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 26724.45,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.04883,
+        "nll_nats": 59964.46558,
+        "tokens": 13461,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 68704.61,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.06956,
+        "nll_nats": 61712.67773,
+        "tokens": 13544,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 64343.38,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.02577,
+        "nll_nats": 51983.81445,
+        "tokens": 13375,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 55294.7,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.44094,
+        "nll_nats": 65143.54956,
+        "tokens": 14950,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 65634.74,
+        "eval_windows": 501
+      },
+      "lug": {
+        "bpb": 3.08472,
+        "nll_nats": 61745.90894,
+        "tokens": 13812,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 97885.0,
+        "eval_windows": 502
+      },
+      "nyn": {
+        "bpb": 3.09425,
+        "nll_nats": 64533.9624,
+        "tokens": 14100,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 102807.39,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.04241,
+        "nll_nats": 55605.79492,
+        "tokens": 14261,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 106572.12,
+        "eval_windows": 502
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.33846,
+        "nll_nats": 109801.40918,
+        "tokens": 25754,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 68903.45,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.14865,
+        "nll_nats": 108170.17029,
+        "tokens": 23848,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 89805.16,
+        "eval_windows": 1000
+      },
+      "nyn": {
+        "bpb": 3.05335,
+        "nll_nats": 105831.65161,
+        "tokens": 23281,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 91895.15,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.1172,
+        "nll_nats": 94799.75574,
+        "tokens": 23957,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 79956.49,
+        "eval_windows": 1000
+      }
+    },
+    "checkpoint": "balanced-lm-weights.npz"
+  },
+  {
+    "method": "fairmax",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 53,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 12.834,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 170509,
+    "training_examples_truncated": 38,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 7.00055
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.89928
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 5.05186
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.68847
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.52718
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.58544
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.45688
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.31527
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.34316
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.39878
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.25885
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.26297,
+        "nll_nats": 60143.65894,
+        "tokens": 13951,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 23417.64,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.07442,
+        "nll_nats": 60467.88501,
+        "tokens": 13955,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 96944.87,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.07586,
+        "nll_nats": 61839.35718,
+        "tokens": 13898,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 94128.31,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.04509,
+        "nll_nats": 52315.64551,
+        "tokens": 13605,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 64468.46,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.27034,
+        "nll_nats": 61913.82544,
+        "tokens": 14346,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 79229.37,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.11713,
+        "nll_nats": 62394.59229,
+        "tokens": 14385,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 93050.13,
+        "eval_windows": 503
+      },
+      "nyn": {
+        "bpb": 3.10095,
+        "nll_nats": 64673.82227,
+        "tokens": 14505,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 104102.18,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.0665,
+        "nll_nats": 56046.18817,
+        "tokens": 14543,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 121885.9,
+        "eval_windows": 506
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.15549,
+        "nll_nats": 103783.42822,
+        "tokens": 24665,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 96250.38,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.17059,
+        "nll_nats": 108923.82593,
+        "tokens": 24777,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 86939.74,
+        "eval_windows": 1001
+      },
+      "nyn": {
+        "bpb": 3.08273,
+        "nll_nats": 106850.0863,
+        "tokens": 24082,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 100937.29,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.12676,
+        "nll_nats": 95090.42554,
+        "tokens": 24445,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 85317.19,
+        "eval_windows": 1000
+      }
+    },
+    "checkpoint": "fairmax-lm-weights.npz"
+  },
+  {
+    "method": "adaptive",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 53,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 17.301,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 168947,
+    "training_examples_truncated": 35,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.99884
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.95981
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 5.09414
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.7635
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.61508
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.66946
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.54595
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.40253
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.43364
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.4281
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.31077
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.41138,
+        "nll_nats": 62879.21216,
+        "tokens": 14362,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 31384.73,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.07464,
+        "nll_nats": 60472.104,
+        "tokens": 13611,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 78380.25,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.09616,
+        "nll_nats": 62247.45776,
+        "tokens": 13671,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 80258.4,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.04322,
+        "nll_nats": 52283.64062,
+        "tokens": 13382,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 64299.44,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.40882,
+        "nll_nats": 64535.48145,
+        "tokens": 14739,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 69595.57,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.10156,
+        "nll_nats": 62083.02148,
+        "tokens": 13935,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 71982.26,
+        "eval_windows": 502
+      },
+      "nyn": {
+        "bpb": 3.11998,
+        "nll_nats": 65070.5332,
+        "tokens": 14247,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 67993.19,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.06345,
+        "nll_nats": 55990.37939,
+        "tokens": 14289,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 81046.7,
+        "eval_windows": 503
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.30503,
+        "nll_nats": 108701.86353,
+        "tokens": 25382,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 57491.63,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.17061,
+        "nll_nats": 108924.73547,
+        "tokens": 24094,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 62561.34,
+        "eval_windows": 1001
+      },
+      "nyn": {
+        "bpb": 3.07893,
+        "nll_nats": 106718.34924,
+        "tokens": 23489,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 65465.66,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.14396,
+        "nll_nats": 95613.50134,
+        "tokens": 24087,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 67039.98,
+        "eval_windows": 1000
+      }
+    },
+    "checkpoint": "parity-lm-weights.npz"
+  },
+  {
+    "method": "pooled",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 71,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 17.69,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 167814,
+    "training_examples_truncated": 28,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.97047
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.91271
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 5.10439
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.8328
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.61596
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.61556
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.50133
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.36184
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.271
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.22895
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.3496
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.3343,
+        "nll_nats": 61458.46216,
+        "tokens": 14582,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 27567.45,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.03069,
+        "nll_nats": 59607.70654,
+        "tokens": 13425,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 66711.95,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.02126,
+        "nll_nats": 60741.57593,
+        "tokens": 13441,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 75299.88,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.03332,
+        "nll_nats": 52113.4668,
+        "tokens": 13437,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 61458.36,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.35073,
+        "nll_nats": 63435.84473,
+        "tokens": 15003,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 93093.17,
+        "eval_windows": 501
+      },
+      "lug": {
+        "bpb": 3.06469,
+        "nll_nats": 61344.9353,
+        "tokens": 13786,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 75062.28,
+        "eval_windows": 500
+      },
+      "nyn": {
+        "bpb": 3.04659,
+        "nll_nats": 63539.99927,
+        "tokens": 14025,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 70146.76,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.06109,
+        "nll_nats": 55947.17139,
+        "tokens": 14375,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 61123.06,
+        "eval_windows": 505
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.24118,
+        "nll_nats": 106602.00256,
+        "tokens": 25810,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 66644.19,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.10957,
+        "nll_nats": 106827.66931,
+        "tokens": 23690,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 74667.92,
+        "eval_windows": 1000
+      },
+      "nyn": {
+        "bpb": 2.99833,
+        "nll_nats": 103924.60828,
+        "tokens": 23084,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 62045.62,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.13011,
+        "nll_nats": 95192.36975,
+        "tokens": 24120,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 74178.23,
+        "eval_windows": 1000
+      }
+    },
+    "checkpoint": "pooled-lm-weights.npz"
+  },
+  {
+    "method": "balanced",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 71,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 17.684,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 167806,
+    "training_examples_truncated": 29,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.973
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.90845
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 5.12355
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.82849
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.61547
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.60077
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.48871
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.38246
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.32917
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.30282
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.40494
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.40034,
+        "nll_nats": 62675.72144,
+        "tokens": 14548,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 26334.84,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.06073,
+        "nll_nats": 60198.6228,
+        "tokens": 13462,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 90338.21,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.06586,
+        "nll_nats": 61638.24072,
+        "tokens": 13536,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 83846.37,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.01811,
+        "nll_nats": 51852.21851,
+        "tokens": 13366,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 70814.49,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.41493,
+        "nll_nats": 64651.19604,
+        "tokens": 14958,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 64256.66,
+        "eval_windows": 501
+      },
+      "lug": {
+        "bpb": 3.09864,
+        "nll_nats": 62024.64136,
+        "tokens": 13835,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 83832.59,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.09448,
+        "nll_nats": 64538.82446,
+        "tokens": 14143,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 78449.0,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.03899,
+        "nll_nats": 55543.39429,
+        "tokens": 14256,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 74152.21,
+        "eval_windows": 503
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.29984,
+        "nll_nats": 108531.1106,
+        "tokens": 25764,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 85432.2,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.13994,
+        "nll_nats": 107870.99377,
+        "tokens": 23773,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 72668.91,
+        "eval_windows": 1001
+      },
+      "nyn": {
+        "bpb": 3.04252,
+        "nll_nats": 105456.35608,
+        "tokens": 23237,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 71296.86,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.12284,
+        "nll_nats": 94971.24731,
+        "tokens": 23999,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 74533.8,
+        "eval_windows": 1000
+      }
+    },
+    "checkpoint": "balanced-lm-weights.npz"
+  },
+  {
+    "method": "fairmax",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 71,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 11.069,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 169797,
+    "training_examples_truncated": 32,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.96826
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.8525
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 5.05503
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.79785
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.57388
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.53278
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.50247
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.33436
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.24702
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.1811
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.31746
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.19695,
+        "nll_nats": 58926.66919,
+        "tokens": 13992,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 26538.85,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.08973,
+        "nll_nats": 60769.02832,
+        "tokens": 13917,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 94164.05,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.06958,
+        "nll_nats": 61713.11206,
+        "tokens": 13909,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 74027.75,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 2.99796,
+        "nll_nats": 51505.94263,
+        "tokens": 13608,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 104494.41,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.20676,
+        "nll_nats": 60710.12939,
+        "tokens": 14379,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 84742.31,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.1285,
+        "nll_nats": 62622.31519,
+        "tokens": 14310,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 62050.13,
+        "eval_windows": 502
+      },
+      "nyn": {
+        "bpb": 3.102,
+        "nll_nats": 64695.67725,
+        "tokens": 14552,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 50868.71,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.01305,
+        "nll_nats": 55069.31781,
+        "tokens": 14525,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 72358.09,
+        "eval_windows": 506
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.0979,
+        "nll_nats": 101889.33948,
+        "tokens": 24751,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 53699.29,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.18429,
+        "nll_nats": 109394.46118,
+        "tokens": 24720,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 67752.77,
+        "eval_windows": 1001
+      },
+      "nyn": {
+        "bpb": 3.07705,
+        "nll_nats": 106653.20435,
+        "tokens": 24141,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 81400.7,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.07695,
+        "nll_nats": 93575.67236,
+        "tokens": 24423,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 81934.91,
+        "eval_windows": 1000
+      }
+    },
+    "checkpoint": "fairmax-lm-weights.npz"
+  },
+  {
+    "method": "adaptive",
+    "device": "cpu:0",
+    "jax_version": "0.12.2",
+    "seed": 71,
+    "steps": 250,
+    "batch": 24,
+    "context": 64,
+    "dim": 48,
+    "heads": 4,
+    "layers": 2,
+    "model_tokens": 1026,
+    "params": 89184,
+    "train_seconds_excluding_first_step": 10.945,
+    "training_texts_drawn": 6000,
+    "training_tokens_scored": 168141,
+    "training_examples_truncated": 28,
+    "history": [
+      {
+        "step": 1,
+        "loss_nats_per_token": 6.96702
+      },
+      {
+        "step": 25,
+        "loss_nats_per_token": 5.90041
+      },
+      {
+        "step": 50,
+        "loss_nats_per_token": 5.10934
+      },
+      {
+        "step": 75,
+        "loss_nats_per_token": 4.82591
+      },
+      {
+        "step": 100,
+        "loss_nats_per_token": 4.61551
+      },
+      {
+        "step": 125,
+        "loss_nats_per_token": 4.59621
+      },
+      {
+        "step": 150,
+        "loss_nats_per_token": 4.51136
+      },
+      {
+        "step": 175,
+        "loss_nats_per_token": 4.35712
+      },
+      {
+        "step": 200,
+        "loss_nats_per_token": 4.28179
+      },
+      {
+        "step": 225,
+        "loss_nats_per_token": 4.27874
+      },
+      {
+        "step": 250,
+        "loss_nats_per_token": 4.35706
+      }
+    ],
+    "dev": {
+      "eng": {
+        "bpb": 3.30778,
+        "nll_nats": 60969.49146,
+        "tokens": 14386,
+        "bytes": 26592,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 29655.64,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.06085,
+        "nll_nats": 60200.94385,
+        "tokens": 13579,
+        "bytes": 28375,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 87408.19,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.07188,
+        "nll_nats": 61759.32251,
+        "tokens": 13656,
+        "bytes": 29005,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 80438.4,
+        "eval_windows": 500
+      },
+      "ach": {
+        "bpb": 3.04347,
+        "nll_nats": 52287.87622,
+        "tokens": 13378,
+        "bytes": 24786,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 86905.14,
+        "eval_windows": 501
+      }
+    },
+    "test": {
+      "eng": {
+        "bpb": 3.32285,
+        "nll_nats": 62907.96948,
+        "tokens": 14784,
+        "bytes": 27313,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 43639.41,
+        "eval_windows": 500
+      },
+      "lug": {
+        "bpb": 3.09368,
+        "nll_nats": 61925.34937,
+        "tokens": 13944,
+        "bytes": 28878,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 69173.18,
+        "eval_windows": 501
+      },
+      "nyn": {
+        "bpb": 3.09501,
+        "nll_nats": 64549.77197,
+        "tokens": 14264,
+        "bytes": 30089,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 66511.96,
+        "eval_windows": 504
+      },
+      "ach": {
+        "bpb": 3.06469,
+        "nll_nats": 56012.96582,
+        "tokens": 14303,
+        "bytes": 26368,
+        "sentences": 500,
+        "teacher_forced_tokens_per_second": 69014.44,
+        "eval_windows": 504
+      }
+    },
+    "external": {
+      "eng": {
+        "bpb": 3.21681,
+        "nll_nats": 105800.27759,
+        "tokens": 25452,
+        "bytes": 47450,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 80213.05,
+        "eval_windows": 1000
+      },
+      "lug": {
+        "bpb": 3.14356,
+        "nll_nats": 107995.44409,
+        "tokens": 24024,
+        "bytes": 49563,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 91887.33,
+        "eval_windows": 1001
+      },
+      "nyn": {
+        "bpb": 3.04534,
+        "nll_nats": 105554.06616,
+        "tokens": 23455,
+        "bytes": 50005,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 84979.95,
+        "eval_windows": 1000
+      },
+      "ach": {
+        "bpb": 3.14897,
+        "nll_nats": 95765.89673,
+        "tokens": 24050,
+        "bytes": 43875,
+        "sentences": 1000,
+        "teacher_forced_tokens_per_second": 93459.4,
+        "eval_windows": 1000
+      }
+    },
+    "checkpoint": "parity-lm-weights.npz"
+  }
+]

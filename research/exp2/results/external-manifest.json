@@ -1,0 +1,16 @@
+{
+  "source": "https://doi.org/10.7910/DVN/BEROE0",
+  "version": "1.0",
+  "file_id": 7648900,
+  "license": "CC BY 4.0",
+  "md5": "d59bff501f0037f123d8e46d37ee17c2",
+  "rows_in_workbook": 5065,
+  "missing": 0,
+  "excluded_any_language_normalized_overlap": 34,
+  "deduplicated_english": 13,
+  "remaining": 5018,
+  "sample_size": 1000,
+  "sample_seed": 2027,
+  "selection": "normalized exact-string dedup against every SALT split; semantic overlap not ruled out",
+  "language_note": "Runyankore translation column mapped to SALT Runyankole (nyn)"
+}

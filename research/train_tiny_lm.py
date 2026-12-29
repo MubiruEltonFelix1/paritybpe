@@ -14,7 +14,7 @@ import jax
 import jax.numpy as jnp
 from paritybpe import BPE, LANGS
 from run_benchmark import rows
-MODES=("pooled","balanced","parity")
+MODES=("pooled","balanced","parity","fairmax")
 BOS=1024; PAD=1025; N_VOCAB=1026
 
 def init(seed,dim,context,layers):
@@ -89,7 +89,7 @@ def eval_split(p,score,enc,samples,length,batch):
     return results
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--data",type=Path,required=True);p.add_argument("--out",type=Path,default=Path("dist/research"));p.add_argument("--mode",choices=MODES,required=True);p.add_argument("--steps",type=int,default=250);p.add_argument("--batch",type=int,default=24);p.add_argument("--context",type=int,default=64);p.add_argument("--dim",type=int,default=48);p.add_argument("--heads",type=int,default=4);p.add_argument("--layers",type=int,default=2);p.add_argument("--seed",type=int,default=42);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--data",type=Path,required=True);p.add_argument("--out",type=Path,default=Path("dist/research"));p.add_argument("--mode",choices=MODES,required=True);p.add_argument("--steps",type=int,default=250);p.add_argument("--batch",type=int,default=24);p.add_argument("--context",type=int,default=64);p.add_argument("--dim",type=int,default=48);p.add_argument("--heads",type=int,default=4);p.add_argument("--layers",type=int,default=2);p.add_argument("--seed",type=int,default=42);p.add_argument("--external",type=Path,help="Optional pre-frozen external alignment JSON; evaluation only");a=p.parse_args()
     if a.dim%a.heads:raise ValueError("dim must divide heads")
     enc=BPE(json.loads((a.out/f"{a.mode}.json").read_text())["merges"]);assert len(enc.vocab)==1024
     train_rows=rows(a.data/"train.jsonl");dev=rows(a.data/"dev.jsonl");test=rows(a.data/"test.jsonl")
@@ -116,11 +116,12 @@ def main():
     # test timing is measured after warming.
     dev_res=eval_split(params,score,enc,dev,a.context,a.batch)
     test_res=eval_split(params,score,enc,test,a.context,a.batch)
+    external_res=eval_split(params,score,enc,json.loads(a.external.read_text()),a.context,a.batch) if a.external else None
     result={"method":a.mode,"device":str(jax.devices()[0]),"jax_version":jax.__version__,"seed":a.seed,
       "steps":a.steps,"batch":a.batch,"context":a.context,"dim":a.dim,"heads":a.heads,"layers":a.layers,
       "model_tokens":N_VOCAB,"params":sum(x.size for x in jax.tree_util.tree_leaves(params)),"train_seconds_excluding_first_step":round(duration,3),
       "training_texts_drawn":a.steps*a.batch,"training_tokens_scored":tokens_seen,"training_examples_truncated":truncated,
-      "history":history,"dev":dev_res,"test":test_res}
+      "history":history,"dev":dev_res,"test":test_res,"external":external_res}
     # Save parameters in deterministic tree-leaf order; loader reconstructs the tree from the architecture.
     leaves,tree=jax.tree_util.tree_flatten(params)
     np.savez_compressed(a.out/f"{a.mode}-lm-weights.npz",**{f"param_{i:03d}":np.asarray(v) for i,v in enumerate(leaves)})
