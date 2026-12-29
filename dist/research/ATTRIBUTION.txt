@@ -1,0 +1,15 @@
+SALT v1.1: Sunbird African Language Technology dataset
+Public source: https://github.com/SunbirdAI/salt-data-archive
+Pinned revision: a58f054ee111500bb52bd7b033ecb07d1a79f12c
+Authors: Benjamin Akera, Jonathan Mukiibi, Lydia Sanyu Naggayi, Claire Babirye,
+Isaac Owomugisha, Solomon Nsumba, Joyce Nakatumba-Nabende, Engineer Bainomugisha,
+Ernest Mwebaze and John Quinn.
+Machine Translation For African Languages: Community Creation Of Datasets And Models In Uganda
+3rd Workshop on African Natural Language Processing, 2022.
+License: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+The raw dataset is not included. Learned vocabularies, data-derived metrics and
+checkpoints are provided with the same attribution and CC BY-SA 4.0 terms.
+Changes: selected four languages, fixed train sample, learned token vocabularies,
+held-out summary metrics and tiny language models. No endorsement by authors implied.
+The reference encoder software is third-party MIT-licensed gpt-tokenizer.

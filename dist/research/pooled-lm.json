@@ -1,0 +1,141 @@
+{
+  "method": "pooled",
+  "device": "cpu:0",
+  "jax_version": "0.12.2",
+  "seed": 42,
+  "steps": 250,
+  "batch": 24,
+  "context": 64,
+  "dim": 48,
+  "heads": 4,
+  "layers": 2,
+  "model_tokens": 1026,
+  "params": 89184,
+  "train_seconds_excluding_first_step": 11.417,
+  "training_texts_drawn": 6000,
+  "training_tokens_scored": 167157,
+  "training_examples_truncated": 24,
+  "history": [
+    {
+      "step": 1,
+      "loss_nats_per_token": 6.96791
+    },
+    {
+      "step": 25,
+      "loss_nats_per_token": 5.88253
+    },
+    {
+      "step": 50,
+      "loss_nats_per_token": 5.13849
+    },
+    {
+      "step": 75,
+      "loss_nats_per_token": 4.76182
+    },
+    {
+      "step": 100,
+      "loss_nats_per_token": 4.59569
+    },
+    {
+      "step": 125,
+      "loss_nats_per_token": 4.5816
+    },
+    {
+      "step": 150,
+      "loss_nats_per_token": 4.42776
+    },
+    {
+      "step": 175,
+      "loss_nats_per_token": 4.35618
+    },
+    {
+      "step": 200,
+      "loss_nats_per_token": 4.46665
+    },
+    {
+      "step": 225,
+      "loss_nats_per_token": 4.24585
+    },
+    {
+      "step": 250,
+      "loss_nats_per_token": 4.35449
+    }
+  ],
+  "dev": {
+    "eng": {
+      "bpb": 3.36309,
+      "nll_nats": 61988.97412,
+      "tokens": 14595,
+      "bytes": 26592,
+      "sentences": 500,
+      "teacher_forced_tokens_per_second": 33387.28,
+      "eval_windows": 500
+    },
+    "lug": {
+      "bpb": 3.05882,
+      "nll_nats": 60161.06104,
+      "tokens": 13440,
+      "bytes": 28375,
+      "sentences": 500,
+      "teacher_forced_tokens_per_second": 75797.51,
+      "eval_windows": 501
+    },
+    "nyn": {
+      "bpb": 3.03814,
+      "nll_nats": 61080.91797,
+      "tokens": 13409,
+      "bytes": 29005,
+      "sentences": 500,
+      "teacher_forced_tokens_per_second": 70672.26,
+      "eval_windows": 500
+    },
+    "ach": {
+      "bpb": 3.05751,
+      "nll_nats": 52529.09741,
+      "tokens": 13441,
+      "bytes": 24786,
+      "sentences": 500,
+      "teacher_forced_tokens_per_second": 49008.59,
+      "eval_windows": 501
+    }
+  },
+  "test": {
+    "eng": {
+      "bpb": 3.37404,
+      "nll_nats": 63877.01709,
+      "tokens": 15013,
+      "bytes": 27313,
+      "sentences": 500,
+      "teacher_forced_tokens_per_second": 57373.5,
+      "eval_windows": 501
+    },
+    "lug": {
+      "bpb": 3.09191,
+      "nll_nats": 61889.93677,
+      "tokens": 13792,
+      "bytes": 28878,
+      "sentences": 500,
+      "teacher_forced_tokens_per_second": 77583.17,
+      "eval_windows": 501
+    },
+    "nyn": {
+      "bpb": 3.06426,
+      "nll_nats": 63908.46558,
+      "tokens": 14003,
+      "bytes": 30089,
+      "sentences": 500,
+      "teacher_forced_tokens_per_second": 88264.06,
+      "eval_windows": 504
+    },
+    "ach": {
+      "bpb": 3.09144,
+      "nll_nats": 56502.03418,
+      "tokens": 14379,
+      "bytes": 26368,
+      "sentences": 500,
+      "teacher_forced_tokens_per_second": 79355.33,
+      "eval_windows": 504
+    }
+  },
+  "checkpoint": "pooled-lm-weights.npz"
+}

@@ -1,0 +1,18 @@
+{
+  "dataset": "SunbirdAI/salt-data-archive v1.1",
+  "revision": "a58f054ee111500bb52bd7b033ecb07d1a79f12c",
+  "files": {
+    "train": {
+      "sha256": "8c38438d442fee701b56618d44c0ccee920b39f688a25f28b347e20e1f60f8ed",
+      "lines": 23947
+    },
+    "dev": {
+      "sha256": "79eb0e1279c7e045274f4646594e6bd73844ab333a23179da4a03c5d720c6da1",
+      "lines": 500
+    },
+    "test": {
+      "sha256": "4ce46cd47b29deb72932e064595dff2281cbfc55bf2b0c0816ddc6c3056f9a51",
+      "lines": 500
+    }
+  }
+}

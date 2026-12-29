@@ -1,0 +1,149 @@
+{
+  "method": "pooled",
+  "actual_vocab": 4096,
+  "requested_vocab": 4096,
+  "train_sample": 6000,
+  "train_available": 23947,
+  "seed": 42,
+  "dataset_revision": "a58f054ee111500bb52bd7b033ecb07d1a79f12c",
+  "source": "https://github.com/SunbirdAI/salt-data-archive",
+  "split": "v1.1",
+  "language_codes": [
+    "eng",
+    "lug",
+    "nyn",
+    "ach"
+  ],
+  "dev": {
+    "eng": {
+      "sentences": 500,
+      "tokens": 11499,
+      "mean_tokens": 22.998,
+      "tokens_per_word": 2.5731,
+      "tokens_per_byte": 0.4324,
+      "ratio_to_english": 1.0,
+      "mean_paired_ratio": 1.0,
+      "median_paired_ratio": 1.0,
+      "paired_mean_ci95": [
+        1.0,
+        1.0
+      ],
+      "bytes": 26592,
+      "chars": 26586
+    },
+    "lug": {
+      "sentences": 500,
+      "tokens": 10412,
+      "mean_tokens": 20.824,
+      "tokens_per_word": 2.9092,
+      "tokens_per_byte": 0.3669,
+      "ratio_to_english": 0.9055,
+      "mean_paired_ratio": 0.9111,
+      "median_paired_ratio": 0.8947,
+      "paired_mean_ci95": [
+        0.8935,
+        0.9286
+      ],
+      "bytes": 28375,
+      "chars": 28373
+    },
+    "nyn": {
+      "sentences": 500,
+      "tokens": 10446,
+      "mean_tokens": 20.892,
+      "tokens_per_word": 3.0787,
+      "tokens_per_byte": 0.3601,
+      "ratio_to_english": 0.9084,
+      "mean_paired_ratio": 0.9175,
+      "median_paired_ratio": 0.8846,
+      "paired_mean_ci95": [
+        0.8979,
+        0.9365
+      ],
+      "bytes": 29005,
+      "chars": 28979
+    },
+    "ach": {
+      "sentences": 500,
+      "tokens": 11372,
+      "mean_tokens": 22.744,
+      "tokens_per_word": 2.2505,
+      "tokens_per_byte": 0.4588,
+      "ratio_to_english": 0.989,
+      "mean_paired_ratio": 1.0012,
+      "median_paired_ratio": 0.9615,
+      "paired_mean_ci95": [
+        0.978,
+        1.0245
+      ],
+      "bytes": 24786,
+      "chars": 24786
+    }
+  },
+  "test": {
+    "eng": {
+      "sentences": 500,
+      "tokens": 11805,
+      "mean_tokens": 23.61,
+      "tokens_per_word": 2.5826,
+      "tokens_per_byte": 0.4322,
+      "ratio_to_english": 1.0,
+      "mean_paired_ratio": 1.0,
+      "median_paired_ratio": 1.0,
+      "paired_mean_ci95": [
+        1.0,
+        1.0
+      ],
+      "bytes": 27313,
+      "chars": 27311
+    },
+    "lug": {
+      "sentences": 500,
+      "tokens": 10730,
+      "mean_tokens": 21.46,
+      "tokens_per_word": 2.9277,
+      "tokens_per_byte": 0.3716,
+      "ratio_to_english": 0.9089,
+      "mean_paired_ratio": 0.9205,
+      "median_paired_ratio": 0.8929,
+      "paired_mean_ci95": [
+        0.9003,
+        0.9431
+      ],
+      "bytes": 28878,
+      "chars": 28878
+    },
+    "nyn": {
+      "sentences": 500,
+      "tokens": 10940,
+      "mean_tokens": 21.88,
+      "tokens_per_word": 3.1124,
+      "tokens_per_byte": 0.3636,
+      "ratio_to_english": 0.9267,
+      "mean_paired_ratio": 0.935,
+      "median_paired_ratio": 0.9048,
+      "paired_mean_ci95": [
+        0.9164,
+        0.9548
+      ],
+      "bytes": 30089,
+      "chars": 30033
+    },
+    "ach": {
+      "sentences": 500,
+      "tokens": 12164,
+      "mean_tokens": 24.328,
+      "tokens_per_word": 2.2631,
+      "tokens_per_byte": 0.4613,
+      "ratio_to_english": 1.0304,
+      "mean_paired_ratio": 1.0403,
+      "median_paired_ratio": 1.0,
+      "paired_mean_ci95": [
+        1.0137,
+        1.0672
+      ],
+      "bytes": 26368,
+      "chars": 26368
+    }
+  }
+}
